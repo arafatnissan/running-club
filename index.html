@@ -1,87 +1,149 @@
 
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>The Running Club</title>
+
 <style>
 * { box-sizing: border-box; }
+
 body {
   margin: 0;
-  font-family: Arial, sans-serif;
   background: #f5f6ef;
-  color: #263d30;
+  font-family: Arial, sans-serif;
+  color: #294332;
 }
+
 main {
   max-width: 650px;
   margin: auto;
-  padding: 25px 20px 50px;
+  padding: 25px 18px 50px;
 }
+
 .hero {
-  background: #dfe9dc;
-  padding: 45px 25px;
+  background: #e3ecdf;
+  padding: 35px 22px;
   border-radius: 22px;
   text-align: center;
 }
+
 .tag {
-  font-size: 12px;
   letter-spacing: 3px;
-  color: #65816a;
+  font-size: 11px;
+  color: #68816a;
 }
-h1 { font-size: 42px; margin: 18px 0 10px; }
-p { line-height: 1.7; color: #667568; }
+
+h1 {
+  font-size: 38px;
+  margin: 20px 0 12px;
+}
+
+p {
+  line-height: 1.7;
+  color: #68786a;
+}
+
 .hero img {
   width: 100%;
-  border-radius: 15px;
-  margin-top: 20px;
+  border-radius: 16px;
+  margin-top: 15px;
 }
+
 section {
   background: white;
   padding: 25px;
   border-radius: 18px;
   margin-top: 20px;
 }
-h2 { font-size: 23px; }
-ul { padding-left: 22px; line-height: 2.2; color: #536657; }
+
+h2 { font-size: 22px; }
+
+ul {
+  padding-left: 22px;
+  line-height: 2.2;
+  color: #536657;
+}
+
 .detail {
   display: flex;
   justify-content: space-between;
+  gap: 10px;
+  padding: 13px 0;
   border-bottom: 1px solid #eee;
-  padding: 12px 0;
-  gap: 12px;
 }
-.detail span:last-child { font-weight: bold; }
-.actions { text-align: center; padding: 30px 10px; }
+
+.detail span:last-child {
+  font-weight: bold;
+  text-align: right;
+}
+
+.actions { text-align: center; }
+
 button {
-  border: 0;
+  border: none;
   border-radius: 30px;
   padding: 15px 24px;
   margin: 7px;
   font-size: 15px;
   cursor: pointer;
 }
-.yes { background: #456c50; color: white; }
-.more { background: #e4e9df; color: #35523c; }
-#result { margin-top: 20px; font-weight: bold; color: #456c50; }
-footer { text-align: center; color: #9aa49a; font-size: 12px; margin-top: 30px; }
+
+.yes {
+  background: #456c50;
+  color: white;
+}
+
+.more {
+  background: #e6ece2;
+  color: #35523c;
+}
+
+#result {
+  margin-top: 15px;
+  color: #456c50;
+  font-weight: bold;
+}
+
+footer {
+  text-align: center;
+  font-size: 11px;
+  color: #9aa49a;
+  margin-top: 30px;
+}
 </style>
 </head>
+
 <body>
 <main>
 
 <div class="hero">
   <div class="tag">A SMALL IDEA • A BIG MILE</div>
+
   <h1>Let's Talk Running. 🏃</h1>
-  <p>A little idea to share running tips, videos, motivation and everything about running.</p>
-  <img src="https://images.unsplash.com/photo-1552674605-db6ffd4facb5?w=900"
-       alt="Running together">
+
+  <p>
+    A little idea to share running tips, videos,
+    motivation and everything about running.
+  </p>
+
+  <img
+    src="https://images.unsplash.com/photo-1552674605-db6ffd4facb5?w=900"
+    alt="Running">
+
   <p><b>But first, I need your permission.</b></p>
 </div>
 
 <section>
   <h2>💡 What's the idea?</h2>
-  <p>Create a small WhatsApp group where we can share useful running-related stuff and learn together.</p>
+
+  <p>
+    Create a small WhatsApp group where we can
+    share useful running-related stuff and learn together.
+  </p>
+
   <ul>
     <li>🏃 Running tips & techniques</li>
     <li>🎥 Helpful videos and tutorials</li>
@@ -94,17 +156,41 @@ footer { text-align: center; color: #9aa49a; font-size: 12px; margin-top: 30px; 
 
 <section>
   <h2>📋 Group Proposal</h2>
-  <div class="detail"><span>Group name</span><span>The Running Club</span></div>
-  <div class="detail"><span>Members</span><span>2 (for now)</span></div>
-  <div class="detail"><span>Main purpose</span><span>Learn & Share</span></div>
-  <div class="detail"><span>Group admin</span><span>Pending approval 😌</span></div>
+
+  <div class="detail">
+    <span>Group name</span>
+    <span>The Running Club</span>
+  </div>
+
+  <div class="detail">
+    <span>Members</span>
+    <span>2 (for now)</span>
+  </div>
+
+  <div class="detail">
+    <span>Main purpose</span>
+    <span>Learn & Share</span>
+  </div>
+
+  <div class="detail">
+    <span>Group admin</span>
+    <span>Pending approval 😌</span>
+  </div>
 </section>
 
 <section class="actions">
   <h2>So, what do you say?</h2>
+
   <p>May I create this little WhatsApp group?</p>
-  <button class="yes" onclick="approve()">Yes, let's do it! 🏃</button>
-  <button class="more" onclick="moreInfo()">I have questions 👀</button>
+
+  <button class="yes" onclick="approve()">
+    Yes, let's do it! 🏃
+  </button>
+
+  <button class="more" onclick="moreInfo()">
+    I have questions 👀
+  </button>
+
   <div id="result"></div>
 </section>
 
@@ -114,13 +200,16 @@ footer { text-align: center; color: #9aa49a; font-size: 12px; margin-top: 30px; 
 
 </main>
 
+<script>
 function approve() {
   window.location.href = "thank-you.html";
 }
+
 function moreInfo() {
   document.getElementById("result").innerHTML =
-    "Of course! Let's discuss the group idea first. 😊";
+    "Of course! Let's discuss the idea first. 😊";
 }
 </script>
+
 </body>
 </html>
